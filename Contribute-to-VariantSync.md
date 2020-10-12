@@ -1,1 +1,5 @@
-Lorem Ipsum
+1. Fork the project to your namespace
+2. Develop
+3. Open a pull request, your PR message should state the issues fixed by the pull request*.
+
+*: If your development efforts are not focused on fixing an existing issue but implementing an enhancement of VariantSync, please file an issue with the label [enhancement](https://github.com/tthuem/VariantSync/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement) first.
